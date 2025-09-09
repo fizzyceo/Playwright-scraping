@@ -1,0 +1,386 @@
+<body onload="startTime()" style="height: auto;">
+    <form method="post" action="./Login.aspx" id="aspnetForm" data-dashlane-rid="7bfadc1e38ca5ab7" data-dashlane-classification="login">
+<div class="aspNetHidden">
+<input type="hidden" name="ctl00_ScriptManager1_TSM" id="ctl00_ScriptManager1_TSM" value=";;System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35:fr-FR:d20f15a2-81e5-4f24-80b9-9fe501a4ce09:ea597d4b:b25378d2">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTc1OTg5NzEwNmRkcLu9Rs+56LkljtslGmwvd1Q++/TXl3nPluCic2Dy/R4=">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/eLIS/WebResource.axd?d=dP7L5qCVanV7i17yaq6ai3rXwMjt-eFbbApmgmBZX7cfDAH8jqXHGV98j43x95__IenFh5QNKvpQnXZRfnoVOz49QErXWI5imu9_QVzN5zk1&amp;t=638286115360000000" type="text/javascript"></script>
+
+
+<script src="/eLIS/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl00_ScriptManager1_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3afr-FR%3ad20f15a2-81e5-4f24-80b9-9fe501a4ce09%3aea597d4b%3ab25378d2" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('Échec du chargement de l\u0027infrastructure ASP.NET Ajax côté client.');
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="0AB20C0D">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAARE+MBhxsepNMhBmKXTOpuzjA/7+ozTbUmN8nHT7BkSFvh3wTm5ofCInxVAAxrLtcewS4xnW8ZIVB06X7opsHDkoQdYZ13it9umKEiDo+uipe7jYlTtbq4n6mHu7Rrh4Z0=">
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+        <div>
+            
+    
+    <div class="top-content">
+        <div class="inner-bg">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-sm-offset-2 text">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4">
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="form-box">
+                            <div class="form-top">
+                                <div class="form-top-left">
+                                    <h3>
+                                        eLIS Login</h3>
+                                    <p>
+                                        Entrez votre username et votre password</p>
+                                </div>
+                            </div>
+                            <div class="form-bottom">
+                                
+                                <div class="form-group">
+                                    <input name="ctl00$ContentPlaceHolder1$txtusername" type="text" value="ILYES" id="ctl00_ContentPlaceHolder1_txtusername" class="form-control" placeholder="Enter Username" data-dashlane-rid="3349a81478080978" data-dashlane-classification="username" data-kwcachedvalue="ILYES" data-kwimpalastatus="alive" data-kwimpalaid="1756492476924-0">
+                                </div>
+                                <div class="form-group">
+                                    <input name="ctl00$ContentPlaceHolder1$txtpwd" type="password" id="ctl00_ContentPlaceHolder1_txtpwd" class="form-control" placeholder="Enter Password" data-dashlane-rid="a2ee943c45e522d1" data-dashlane-classification="password" data-kwimpalastatus="alive" data-kwimpalaid="1756492476924-1">
+                                </div>
+                                <input type="submit" name="ctl00$ContentPlaceHolder1$btnLogin" value="LogIn" id="ctl00_ContentPlaceHolder1_btnLogin" class="btn btn-success btn-block" data-dashlane-rid="308482adfed5e678" data-dashlane-classification="action,login" data-kwimpalastatus="dead">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    
+        </div></form>
+        <script type="text/javascript" src="Js/popper.min.js"></script>
+        <script type="text/javascript" src="Scripts/bootstrap.min.js"></script>
+        <script type="text/javascript" src="Js/all.js"></script>
+        <script type="text/javascript" src="Select2/Js/select2.js"></script>
+        <script type="text/javascript" src="Scripts/toastr.min.js"></script>
+        <script type="module" src="sweetalert2/sweetalert2.js"></script>
+        <script type="text/javascript" src="AdminLte/dist/js/adminlte.min.js"></script>
+        <script type="text/javascript">
+            $(".js-example-placeholder-single").select2({
+                placeholder: "Select ",
+                allowClear: true
+            });
+            $(function () {
+                $('[data-toggle="tooltip"]').tooltip()
+            });
+        </script>
+        <script type="text/javascript">
+            // Hide submenus
+            $('#body-row .collapse').collapse('hide');
+
+            // Collapse/Expand icon
+            $('#collapse-icon').addClass('fa-angle-double-right');
+
+            // Collapse click
+            $('[data-toggle=sidebar-colapse]').click(function () {
+                SidebarCollapse();
+            });
+            function SidebarCollapse() {
+                $('.menu-collapsed').toggleClass('d-flex');
+                //$('.sidebar-submenu').toggleClass('d-flex');
+                $('.submenu-icon').toggleClass('d-flex');
+                $('#sidebar-container').toggleClass('sidebar-expanded sidebar-collapsed');
+
+                // Treating d-flex/d-none on separators with title
+                var SeparatorTitle = $('.sidebar-separator-title');
+                if (SeparatorTitle.hasClass('d-none')) {
+                    SeparatorTitle.removeClass('d-none');
+                    SeparatorTitle.addClass('d-flex');
+                } else {
+                    SeparatorTitle.addClass('d-none');
+                }
+
+                // Collapse/Expand icon
+                $('#collapse-icon').toggleClass('fa-angle-double-left fa-angle-double-right');
+            }
+        //        $(document).ready(function () {
+
+        //            SidebarCollapse();
+
+        //        });
+        </script>
+        <script type="text/javascript">function startTime() { CheckAlerte(); CheckNewMail(); setTimeout(startTime, 30000); }
+
+        </script>
+        <script type="text/javascript">
+            $(function () {
+                //var Toast = Swal.mixin({
+                //  toast: true,
+                //  position: 'top-end',
+                //  showConfirmButton: false,
+                //  timer: 3000
+                //});
+
+                //$('.swalDefaultSuccess').click(function() {
+                //  Toast.fire({
+                //    icon: 'success',
+                //    title: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                //  })
+                //});
+                //$('.swalDefaultInfo').click(function() {
+                //  Toast.fire({
+                //    icon: 'info',
+                //    title: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                //  })
+                //});
+                //$('.swalDefaultError').click(function() {
+                //  Toast.fire({
+                //    icon: 'error',
+                //    title: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                //  })
+                //});
+                //$('.swalDefaultWarning').click(function() {
+                //  Toast.fire({
+                //    icon: 'warning',
+                //    title: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                //  })
+                //});
+                //$('.swalDefaultQuestion').click(function() {
+                //  Toast.fire({
+                //    icon: 'question',
+                //    title: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                //  })
+                //});
+
+                $('.toastrDefaultSuccess').click(function () {
+                    toastr.success('Lorem ipsum dolor sit amet, consetetur sadipscing elitr.')
+                });
+                $('.toastrDefaultInfo').click(function () {
+                    toastr.info('Lorem ipsum dolor sit amet, consetetur sadipscing elitr.')
+                });
+                $('.toastrDefaultError').click(function () {
+                    toastr.error('Lorem ipsum dolor sit amet, consetetur sadipscing elitr.')
+                });
+                $('.toastrDefaultWarning').click(function () {
+                    toastr.warning('Lorem ipsum dolor sit amet, consetetur sadipscing elitr.')
+                });
+
+                $('.toastsDefaultDefault').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultTopLeft').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        position: 'topLeft',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultBottomRight').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        position: 'bottomRight',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultBottomLeft').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        position: 'bottomLeft',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultAutohide').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        autohide: true,
+                        delay: 750,
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultNotFixed').click(function () {
+                    $(document).Toasts('create', {
+                        title: 'Toast Title',
+                        fixed: false,
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultFull').click(function () {
+                    $(document).Toasts('create', {
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        icon: 'fas fa-envelope fa-lg',
+                    })
+                });
+                $('.toastsDefaultFullImage').click(function () {
+                    $(document).Toasts('create', {
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        image: '../../dist/img/user3-128x128.jpg',
+                        imageAlt: 'User Picture',
+                    })
+                });
+                $('.toastsDefaultSuccess').click(function () {
+                    $(document).Toasts('create', {
+                        class: 'bg-success',
+                        title: 'Patient a Valider',
+                        subtitle: 'Subtitle',
+                        body: 'Merci de valider le patient suivant <a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a>',
+                        icon: 'fas fa-lg fa-info  fa-2x',
+                    })
+                });
+                $('.toastsDefaultInfo').click(function () {
+                    $(document).Toasts('create', {
+                        class: 'bg-info',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultWarning').click(function () {
+                    $(document).Toasts('create', {
+                        class: 'bg-warning',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultDanger').click(function () {
+                    $(document).Toasts('create', {
+                        class: 'bg-danger',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+                $('.toastsDefaultMaroon').click(function () {
+                    $(document).Toasts('create', {
+                        class: 'bg-maroon',
+                        title: 'Toast Title',
+                        subtitle: 'Subtitle',
+                        body: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr.'
+                    })
+                });
+            });
+        </script>
+        <script type="text/javascript">
+            function DisplayAlerte(titre, sousTitre, body) {
+
+                $(document).Toasts('create', {
+                    class: 'bg-success',
+                    title: titre,
+                    subtitle: sousTitre,
+                    position: 'bottomRight',
+                    //body: 'Merci de valider le patient suivant <a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a>',
+                    body: body,
+                    icon: 'fas fa-lg fa-info  fa-2x',
+                });
+            }
+
+        </script>
+        <script type="text/javascript">
+            function CheckAlerte() {
+                $.ajax({
+                    type: "POST",
+                    url: '/eLIS/WebService.asmx/UpdateNotification',
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+
+                    if (response != null && response.d != null) {
+                        var data = response.d;
+                        if (data != "") {
+                            console.log(data);
+                            //alert(typeof (data)); //it comes out to be string 
+                            //we need to parse it to JSON 
+                            data = $.parseJSON(data);
+                            //alert(data.NotificationText);
+
+                            let keysinobj = Object.keys(data)
+                            for (var k = 0; k < keysinobj.length; k++) {
+                                console.log(k);
+                                DisplayAlerte("Dossier a Valider", "", data[k].NotificationText);
+                            }
+                        }
+                    }
+
+                }
+            });
+            };
+        </script>
+        <script type="text/javascript">
+            function CheckNewMail() {
+                $.ajax({
+                    type: "POST",
+                    url: '/eLIS/WebService.asmx/UpdateNotificationNewMail',
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (response) {
+
+                        if (response != null && response.d != null) {
+                            var data = response.d;
+                            if (data != "") {
+                                console.log(data);
+                                //alert(typeof (data)); //it comes out to be string 
+                                //we need to parse it to JSON 
+                                DisplayAlerteNewMail("Vous avez des messages non lus", "", data);
+                            }
+                        }
+
+                    }
+                });
+            };
+        </script>
+        <script type="text/javascript">
+            function DisplayAlerteNewMail(titre, sousTitre, body) {
+
+                $(document).Toasts('create', {
+                    class: 'bg-info',
+                    title: titre,
+                    subtitle: sousTitre,
+                    position: 'bottomRight',
+                    //body: 'Merci de valider le patient suivant <a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a>',
+                    body: body,
+                    icon: 'fas fa-lg fa-info  fa-2x',
+                });
+            }
+
+        </script>
+    
+
+
+</body>

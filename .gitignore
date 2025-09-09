@@ -1,0 +1,37 @@
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Output files
+*.csv
+*.json
+elis_extraction_*.json
+elis_summary_*.csv
+elis_summary_*_simple.csv
+
+# VSCode
+.vscode/
+
+# Playwright
+playwright-report/
+test-results/
+trace.zip
+
+# Misc
+*.swp
+*.swo
